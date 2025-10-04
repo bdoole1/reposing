@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Funeral Planner MVP v2.1</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🕊️ Funeral Planner MVP</h1>
+      <p class="hint">For phone testing: run backend and frontend with <code>--host 0.0.0.0</code> and open via your LAN IP.</p>
+
+      <section>
+        <h2>Create Plan</h2>
+        <form id="createForm">
+          <div class="grid">
+            <label>Client Name <input required name="client_name" autocomplete="name" /></label>
+            <label>Contact Email <input name="contact_email" type="email" autocomplete="email" /></label>
+            <label>City <input name="city" placeholder="Dublin" autocomplete="address-level2" /></label>
+            <label>Religion <input name="religion" placeholder="Catholic / Non-religious" /></label>
+            <label>Style <input name="style" placeholder="Traditional / Celebration of Life" /></label>
+            <label>Disposition
+              <select name="disposition">
+                <option>Burial</option>
+                <option>Cremation</option>
+              </select>
+            </label>
+            <label>Budget (€) <input name="budget_eur" type="number" step="100" inputmode="numeric" /></label>
+            <label class="check">Wants Flowers <input type="checkbox" name="wants_flowers" checked /></label>
+            <label class="check">Wants Music <input type="checkbox" name="wants_music" checked /></label>
+            <label class="check">Printed Booklets <input type="checkbox" name="wants_printed_booklets" checked /></label>
+            <label class="check">Transport <input type="checkbox" name="wants_transport" checked /></label>
+          </div>
+          <button class="primary" type="submit">Create</button>
+        </form>
+        <pre id="planOut"></pre>
+      </section>
+
+      <section id="planSection" class="hidden">
+        <h2>Plan Timeline</h2>
+        <button id="refreshTimeline">Refresh</button>
+        <ul id="timeline"></ul>
+
+        <h2>Vendor Search</h2>
+        <form id="vendorForm">
+          <div class="grid">
+            <label>Type
+              <select name="type">
+                <option value="funeral_home">Funeral Home</option>
+                <option value="florist">Florist</option>
+                <option value="musician">Musician</option>
+                <option value="caterer">Caterer</option>
+                <option value="transport">Transport</option>
+                <option value="church">Church</option>
+                <option value="crematorium">Crematorium</option>
+                <option value="graveyard">Graveyard</option>
+              </select>
+            </label>
+            <label>Near Latitude <input name="lat" type="number" step="0.0001" value="53.3498" inputmode="decimal" /></label>
+            <label>Near Longitude <input name="lon" type="number" step="0.0001" value="-6.2603" inputmode="decimal" /></label>
+            <label>Limit <input name="limit" type="number" value="5" inputmode="numeric" /></label>
+          </div>
+          <button class="primary" type="submit">Search</button>
+        </form>
+        <ul id="vendorResults"></ul>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

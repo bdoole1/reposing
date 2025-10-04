@@ -1,0 +1,76 @@
+{
+  "client_name": "gadfg",
+  "contact_email": null,
+  "location": {
+    "city": null,
+    "country": "Ireland",
+    "lat": null,
+    "lon": null
+  },
+  "religion": null,
+  "style": null,
+  "disposition": "Burial",
+  "budget_eur": null,
+  "wants_flowers": true,
+  "wants_music": true,
+  "wants_printed_booklets": true,
+  "wants_transport": true,
+  "id": "0d2e59e1-60d3-4251-a7b9-6a5ddc926101",
+  "created_ts": 1759602244.3622518,
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Choose a funeral home / director",
+      "status": "pending",
+      "category": "funeral_home"
+    },
+    {
+      "id": "t2",
+      "title": "Book church/celebrant and grave",
+      "status": "pending",
+      "category": "venue"
+    },
+    {
+      "id": "t3",
+      "title": "Arrange flowers",
+      "status": "pending",
+      "category": "florist"
+    },
+    {
+      "id": "t4",
+      "title": "Book musicians / select music",
+      "status": "pending",
+      "category": "musician"
+    },
+    {
+      "id": "t5",
+      "title": "Create & print service booklets",
+      "status": "pending",
+      "category": "printing"
+    },
+    {
+      "id": "t6",
+      "title": "Arrange family & hearse transport",
+      "status": "pending",
+      "category": "transport"
+    },
+    {
+      "id": "t7",
+      "title": "Draft obituary / death notice",
+      "status": "pending",
+      "category": "content"
+    },
+    {
+      "id": "t8",
+      "title": "Coordinate catering / wake (optional)",
+      "status": "pending",
+      "category": "caterer"
+    },
+    {
+      "id": "t9",
+      "title": "Thank-you cards / donations (optional)",
+      "status": "pending",
+      "category": "aftercare"
+    }
+  ]
+}

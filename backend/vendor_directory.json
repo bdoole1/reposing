@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fh_dublin_01",
+    "type": "funeral_home",
+    "name": "Dublin Family Funerals",
+    "lat": 53.3498,
+    "lon": -6.2603,
+    "phone": "+353-1-000-0000"
+  },
+  {
+    "id": "fh_cork_01",
+    "type": "funeral_home",
+    "name": "Cork Heritage Funerals",
+    "lat": 51.8985,
+    "lon": -8.4756,
+    "phone": "+353-21-000-0000"
+  },
+  {
+    "id": "fl_dublin_01",
+    "type": "florist",
+    "name": "Blooms of Dublin",
+    "lat": 53.3438,
+    "lon": -6.2546,
+    "phone": "+353-1-000-1000"
+  },
+  {
+    "id": "fl_galway_01",
+    "type": "florist",
+    "name": "Corrib Flowers",
+    "lat": 53.2707,
+    "lon": -9.0568,
+    "phone": "+353-91-000-2000"
+  },
+  {
+    "id": "mu_dublin_01",
+    "type": "musician",
+    "name": "Sacred Music Duo",
+    "lat": 53.345,
+    "lon": -6.27,
+    "phone": "+353-1-000-3000"
+  },
+  {
+    "id": "cat_dublin_01",
+    "type": "caterer",
+    "name": "Wake & Tea Catering Co.",
+    "lat": 53.355,
+    "lon": -6.25,
+    "phone": "+353-1-000-4000"
+  },
+  {
+    "id": "tr_dublin_01",
+    "type": "transport",
+    "name": "Emerald Hearse & Cars",
+    "lat": 53.3555,
+    "lon": -6.28,
+    "phone": "+353-1-000-5000"
+  },
+  {
+    "id": "ch_dublin_01",
+    "type": "church",
+    "name": "St. Brigid's Parish",
+    "lat": 53.36,
+    "lon": -6.29,
+    "phone": "+353-1-000-6000"
+  },
+  {
+    "id": "cr_dublin_01",
+    "type": "crematorium",
+    "name": "Dublin City Crematorium",
+    "lat": 53.37,
+    "lon": -6.3,
+    "phone": "+353-1-000-7000"
+  },
+  {
+    "id": "gr_dublin_01",
+    "type": "graveyard",
+    "name": "Glasnevin Cemetery",
+    "lat": 53.3697,
+    "lon": -6.2917,
+    "phone": "+353-1-000-8000"
+  }
+]

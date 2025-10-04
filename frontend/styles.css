@@ -1,0 +1,47 @@
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial; margin: 0; color: #1f2937; background: #fff; }
+.container { max-width: 960px; margin: 0 auto; padding: 16px; }
+h1 { margin: 8px 0 4px; font-size: 24px; }
+h2 { font-size: 20px; margin: 0 0 8px; }
+.hint { color: #6b7280; font-size: 14px; }
+
+section { margin: 16px 0; padding: 16px; border: 1px solid #e5e7eb; border-radius: 14px; background: #fafafa; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+label { display: flex; flex-direction: column; gap: 6px; font-size: 16px; }
+label.check { flex-direction: row; align-items: center; justify-content: space-between; }
+
+input, select, button, textarea {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px; /* prevents iOS zoom on focus */
+  min-height: 44px; /* touch target size */
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  transition: transform 0.02s ease-out, background 0.2s;
+  touch-action: manipulation;
+}
+button:active { transform: translateY(1px); }
+button.primary { background: #111827; color: #fff; border-color: #111827; }
+
+pre { background: #f3f4f6; padding: 12px; border-radius: 10px; overflow: auto; }
+
+ul { list-style: none; padding-left: 0; margin: 8px 0; }
+li { padding: 10px 0; border-bottom: 1px solid #e5e7eb; }
+
+.hidden { display: none; }
+
+/* Focus states for accessibility */
+:focus-visible { outline: 3px solid #60a5fa; outline-offset: 2px; }
